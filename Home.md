@@ -1,4 +1,4 @@
-![OCP-Open-compute-NIC-3-v2-1x-v1-42a](https://github.com/opencomputeproject/OCP-SVR-NIC-Network_Interface_Card/assets/111308254/c7a39aa8-5f99-4063-aa4c-aaf5ebe64563)
+<img src="https://github.com/opencomputeproject/OCP-SVR-NIC-Network_Interface_Card/assets/111308254/c7a39aa8-5f99-4063-aa4c-aaf5ebe64563" width="125" alt="NIC Sub-Project logo" />
 
 # Welcome to the OCP NIC sub-project WIKI!
 
@@ -6,7 +6,7 @@ Operating under the OCP Server Project, the goal of this sub-project is to form 
 
 ## Sub Project Lead
 
-* [Damien Chong (Meta/Facebook)](mailto:damien.chong@ocproject.net)
+* [Damien Chong](mailto:damien.chong@ocproject.net) (Meta/Facebook)
 
 ## Guideline
 
@@ -86,11 +86,11 @@ More information about OCP events can be found at: <http://www.opencompute.org/c
 
 | Name                                                                          | Format  | Version | Date       | Contributor | Link                                                                                                    |
 |-------------------------------------------------------------------------------|---------|---------|------------|-------------|---------------------------------------------------------------------------------------------------------|
-| OCP NIC 3.0 PCIe® Gen5 CLB Fixtures Collateral (Schematics, Layout & BOM)     | ZIP     | N/A     | 11/1/2023  | Dell-EMC    | [Download](https://drive.google.com/file/d/1sC6xtynP7BbNciS7IJ7TT1aiQA5usL_e/view?usp=sharing)          |
-| OCP NIC 3.0 PCIe® Gen5 CBB Fixtures Collateral (Schematics, Layout & BOM)     | ZIP     | N/A     | 11/1/2023  | Dell-EMC    | [Download](https://drive.google.com/file/d/1z0rLz_QJdQ7Oqt7W-M7nMhNrmsigj3uU/view?usp=sharing)          |
-| OCP NIC 3.0 PCIe® Gen3 CLB/CBB Fixtures Collateral (Schematics, Layout & BOM) | ZIP     | N/A     | 6/13/2019  | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=8309619e9b80365aac188b2c4c844143) |
-| OCP NIC 3.0 PCIe® Gen4 CLB/CBB Fixtures Collateral (Schematics, Layout & BOM) | ZIP     | N/A     | 6/13/2019  | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=23b3767750a3b5f9ecb14b0774b12875) |
-| OCP NIC 3.0 Shock & Vibe Fixtures Collateral (Mechanical drawings)            | ZIP     | N/A     | 3/29/2019  | Intel       | [Download](http://files.opencompute.org/oc/public.php?service=files&t=9ffaa7e5681b224bb0f34e6985d7da07) |
+| OCP NIC 3.0 PCIe<sup>&reg;</sup> Gen5 CLB Fixtures Collateral (Schematics, Layout &amp; BOM)     | ZIP     | N/A     | 11/1/2023  | Dell-EMC    | [Download](https://drive.google.com/file/d/1sC6xtynP7BbNciS7IJ7TT1aiQA5usL_e/view?usp=sharing)          |
+| OCP NIC 3.0 PCIe<sup>&reg;</sup> Gen5 CBB Fixtures Collateral (Schematics, Layout &amp; BOM)     | ZIP     | N/A     | 11/1/2023  | Dell-EMC    | [Download](https://drive.google.com/file/d/1z0rLz_QJdQ7Oqt7W-M7nMhNrmsigj3uU/view?usp=sharing)          |
+| OCP NIC 3.0 PCIe<sup>&reg;</sup> Gen3 CLB/CBB Fixtures Collateral (Schematics, Layout &amp; BOM) | ZIP     | N/A     | 6/13/2019  | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=8309619e9b80365aac188b2c4c844143) |
+| OCP NIC 3.0 PCIe<sup>&reg;</sup> Gen4 CLB/CBB Fixtures Collateral (Schematics, Layout &amp; BOM) | ZIP     | N/A     | 6/13/2019  | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=23b3767750a3b5f9ecb14b0774b12875) |
+| OCP NIC 3.0 Shock &amp; Vibe Fixtures Collateral (Mechanical drawings)            | ZIP     | N/A     | 3/29/2019  | Intel       | [Download](http://files.opencompute.org/oc/public.php?service=files&t=9ffaa7e5681b224bb0f34e6985d7da07) |
 | OCP NIC 3.0 SFF Thermal Test Fixtures Collateral (Mechanical)                 | ZIP     | N/A     | 6/4/2018   | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=3d2c62369df9cdc4eb33424af0a203b6) |
 | OCP NIC 3.0 TSFF Thermal Test Fixtures Collateral (Mechanical)                | STP/ZIP | N/A     | 10/20/2021 | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=373d71dc3f8051453129dbcdcf4608ad) |
 | OCP NIC 3.0 Thermal Test Fixtures Collateral (Schematic, Layout)              | ZIP     | N/A     | 2/11/2019  | Dell-EMC    | [Download](http://files.opencompute.org/oc/public.php?service=files&t=f2fb3266dfa855a428ec4554bc232cc0) |
@@ -99,15 +99,15 @@ More information about OCP events can be found at: <http://www.opencompute.org/c
 
 | Name                                         | Format | Version | Date      | Contributor | Link                                                          |
 |----------------------------------------------|--------|---------|-----------|-------------|---------------------------------------------------------------|
-| OCP NIC 3.0 PCIe® Gen3/Gen4 CLB/CBB Fixtures | N/A    | N/A     | 1/21/2020 | UNH-IOL     | [Link](https://www.iol.unh.edu/solutions/test-tools/ocp-pcie) |
+| OCP NIC 3.0 PCIe<sup>&reg;</sup> Gen3/Gen4 CLB/CBB Fixtures | N/A    | N/A     | 1/21/2020 | UNH-IOL     | [Link](https://www.iol.unh.edu/solutions/test-tools/ocp-pcie) |
 
 ### Presentations
 
 | Name                                                            | Format | Version | Date       | Contributor                                             | Link                                                                                                             |
 |-----------------------------------------------------------------|--------|---------|------------|---------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
-| Tall Form Factor Proposal                                       | PDF    | N/A     | 10/7/2020  | Nvidia & Dell-EMC                                       | [Download](http://files.opencompute.org/oc/public.php?service=files&t=bb2b19212e6b5d9f8af2f1ea245f231d)          |
+| Tall Form Factor Proposal                                       | PDF    | N/A     | 10/7/2020  | Nvidia &amp; Dell-EMC                                       | [Download](http://files.opencompute.org/oc/public.php?service=files&t=bb2b19212e6b5d9f8af2f1ea245f231d)          |
 | OCP CLB Impedance Analysis                                      | PDF    | N/A     | 11/6/2019  | HPE                                                     | [Download](http://files.opencompute.org/oc/public.php?service=files&t=5d9ff7c87b82deb8ffb66dfa2bbcd0d9&download) |
-| OCP NIC presentation to Server Workgroup & Incubation Committee | PPTX   | v12     | 1/23/2018  | OCP NIC Sub-project                                     | [Download](http://files.opencompute.org/oc/public.php?service=files&t=fb6459537cb2cf7a77a02b0b86247bec&download) |
+| OCP NIC presentation to Server Workgroup &amp; Incubation Committee | PPTX   | v12     | 1/23/2018  | OCP NIC Sub-project                                     | [Download](http://files.opencompute.org/oc/public.php?service=files&t=fb6459537cb2cf7a77a02b0b86247bec&download) |
 | OCP NIC 3.0 spec project schedule                               | XLSX   | v7      | 1/23/2018  | Facebook                                                | [Download](http://files.opencompute.org/oc/public.php?service=files&t=6b94014ed393a1229c0d3c296c0fc3a0&download) |
 | Mechanical Discussion Deck                                      | ZIP    | v5      | 12/01/2017 | Facebook                                                | [Download](http://files.opencompute.org/oc/public.php?service=files&t=e4c9401b56215bd33ea4f37336710c48&download) |
 | Thermal Discussion Deck                                         | PPTX   | v7      | 11/15/2017 | Facebook                                                | [Download](http://files.opencompute.org/oc/public.php?service=files&t=420aabdf9be26d4d3c90cb199a4cd369&download) |
@@ -283,9 +283,11 @@ Meeting minutes is sent out in mailing list and can be found at [archive](http:/
 ### Communication
 
 * Project communication is done through the [<https://ocp-all.groups.io/g/OCP-NIC>](https://ocp-all.groups.io/g/OCP-NIC).
-* Please make sure following the steps until you receive 1) confirmation email from noreply@Groups.io 2) welcome email from OCP-NIC@OCP-All.groups.io.
+* Please make sure to follow the steps until you receive both:
+  #1 confirmation email from <noreply@Groups.io>
+  #2 welcome email from <OCP-NIC@OCP-All.groups.io>
 
-**Please check your junk box and unblock noreply@Groups.io & OCP-NIC@OCP-All.groups.io if you have trouble getting confirmation email.**
+*Please check your junk box and unblock noreply@Groups.io &amp; OCP-NIC@OCP-All.groups.io if you have trouble getting confirmation email.*
 
 * To access the mailing list archives go to: <https://ocp-all.groups.io/g/OCP-NIC>
 * For general discussion, please use mailing-list above by default; This is public domain and all discussion is archived
