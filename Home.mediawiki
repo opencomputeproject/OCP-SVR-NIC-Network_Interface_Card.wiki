@@ -1,0 +1,306 @@
+<img src="https://github.com/opencomputeproject/OCP-SVR-NIC-Network_Interface_Card/assets/111308254/c7a39aa8-5f99-4063-aa4c-aaf5ebe64563" width="125" alt="NIC Sub-Project logo" />
+
+===Monthly NIC sub-project Community Meetings===
+{| class="wikitable sortable" 
+|-
+! Name
+! Date
+! Presentation
+! Recordings
+! Contributor
+
+|-
+| style="width: 500pt; text-align:left;"   | February 2024 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 2/7/2024
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1HK2aXK9GUX3rWOrT_78K7dTk0d6_r3fg/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=M83yRukmDgw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | December 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 12/6/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1Eucj9K23GCL-8GGaGcNOd-mWDTAktDuZ/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=EsoXz9p45l0 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | November 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 11/1/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1N6l9vSGY3Fuwq_tC6vkDYkGGWS87QgkT/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=Cn438FH3Okg YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | October 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 10/4/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1aY3QjT8Ab-3DsY9POSCb9eNUnNsQezP4/editusp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=EYzIOnEIkYg YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | September 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 9/7/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1nMdvLiOk4LrJJZwfBqefSy_YomcGY377/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=CkKrlhoAKY0 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project| 
+|-
+| style="width: 500pt; text-align:left;"   | August 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 8/9/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1UGGy_nx_DjO_SePNyD5HagYL_bX_KsSe/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=egfShA0AgTo YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | July 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 7/22/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1SwIqyrrmebUw3njitJ6fmw2AzSBqFjrP/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=h1iLjaIpK54 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | June 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 6/7/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/114VIBwki8wjyF5FXMUOF8rDOgI2hOY5u/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=yB1K3W3EI7Y YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | May 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 5/3/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1VdNnm9-Gb0AGbgLholq8iBWwJzERxIVB/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=hl3NdJETOl8 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | April 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 4/5/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1nAAxY4ORWgWjSMIGPofW-7m80qd4oHg7/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=Shm60uJIuMU YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | March 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 3/1/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1qgUNDEScznBfFUuJ-zWDG6Lk9YL6okAu/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=aEazWtFAYmw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | February 2023 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 2/1/2023
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1vd1UmYuzzznU-lz1qlDhukuS-muP9Jbn/edit?usp=drive_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=nabgkibNjhw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | January 2023 No meeting
+| style="width: 100pt; text-align:center;" | -
+| style="width: 100pt; text-align:center;" | -
+| style="width: 100pt; text-align:center;" | -
+| style="width: 150pt; text-align:center;" | -
+|-
+| style="width: 500pt; text-align:left;"   | December 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 12/7/2022
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1LJI_uJRGfwlV_F3zXIdiuD-FR3ioGNWg/edit?usp=share_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=i3gUwMhjgoE YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | November 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 11/2/2022
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1lgjhaHunA80tno3xn6vjSzkGpVmP3EQB/edit?usp=share_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=SYM3pIT-BCE YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | October 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 10/5/2022
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1sLLPxFc5wi-OxAwN4dYdj2MJvOXFpBc7/edit?usp=share_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=NuECa3TPMoI YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | September 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 9/7/2022
+| style="width: 100pt; text-align:center;" | [https://docs.google.com/presentation/d/1JHdnJOOnnLmVatqZT_KsY-eQE0gNaYHu/edit?usp=share_link&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=fMbeA0kdLtU YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | August 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 8/3/2022
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=f92c8cf67e7d42a2f4ab57e2687f2624 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=cMhj53bwLus YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | July 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 7/13/2022
+| style="width: 100pt; text-align:center;" | [Pending]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=rOsbKGvcqH4 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | June 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 6/1/2022
+| style="width: 100pt; text-align:center;" | [Pending]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=m2YVwAmpCKk YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | May 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 5/4/2022
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=26388296aae6f33b48b861d0b7f668ce PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=FkBmtwRi0cY YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | April 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 4/6/2022
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=c2a6960861a9efd686829d277962fc42 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=hvyluPsaX_g YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | March 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 3/2/2022
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=b4d28e6344f8d64e46afeeb5b55def0d PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=wgJuxFUohsw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | February 2022 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 2/2/2022
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=5a0d4e317cfa94a22787cd50427f42b8 PPTX]
+| style="width: 100pt; text-align:center;" | [Not recorded]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | January 2022 No meeting
+| style="width: 100pt; text-align:center;" | -
+| style="width: 100pt; text-align:center;" | -
+| style="width: 100pt; text-align:center;" | -
+| style="width: 150pt; text-align:center;" | -
+|-
+| style="width: 500pt; text-align:left;"   | December 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 12/1/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=910193bcec40959fa366293e7d907915 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=Hb6iBeRUhlY YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | November 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 11/3/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=eb034f1b568b974ba07c063871421e9c PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=gOo6YXSzk4s YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | October 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 10/6/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=6559dd5c978976ca4c4907969ef46b6c PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=z6Vui6vC2SA YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | Sept 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 9/1/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=8280a0a9a6ba752d9cf3979d4d5ac8cc PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=AY3HD-28ovE YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | August 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 8/4/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=4c90ea762880909eaa106043d2fb48b6 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=AnpNKzPPyoc YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | July 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 7/7/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=d374b89e0600ce83007757dd6d930db6 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=mhcZJDON_7Y YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | June 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 6/2/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=2892f768088666ff29f046b8917d20e7 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=RPS9ntUnRaI YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | May 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 5/5/2021
+| style="width: 100pt; text-align:center;" | [Pending]
+| style="width: 100pt; text-align:center;" | [Not recorded]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | April 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 4/7/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=cbf337059cf3e44b01033cfc4e03fbca PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=WniAoTtuTcw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | March 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 3/3/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=2ebbcfdd8580b9f45b6248b0bda29a44 PPTX]
+| style="width: 100pt; text-align:center;" | [Not recorded]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|-
+| style="width: 500pt; text-align:left;"   | February 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 2/3/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=045d25d5e1d3a30c091dca94b7d967de PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=yvE2wHUJpp0 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | January 2021 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 1/13/2021
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=7c7f2fe55bae1d2b064855ca941fd6a1 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=svKRM51-s8A YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | December 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 12/2/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=35fc21711b064f5317fe36e0d784f44b PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=upx-kCgFZ-o YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | November 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 11/4/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=6265cd31079108c14097692f463c2c6a PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=n7ZYMbAzAqw YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | October 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 10/7/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=35fc21711b064f5317fe36e0d784f44b PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=RAIngTln4ws YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | September 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 9/2/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=5a91d609c5256f30dc81f2bd4a390636 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=EXrOB2D1FCI YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | August 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 8/5/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=304d9340461028121118f180c7e9acb6 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=K7J70aWg5-M YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | July 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 7/1/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=f62001b55f808dc927ba0c25c8aabc39 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=kQFbM5XTXG8 YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | June 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 6/3/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=819e4ed3d51faf73a47c945ec6525b47 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=uHMLZiZgiQw&feature=youtu.be YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | May 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 5/6/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=d44ff08692a803edeeb278bd6719bb0d PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=H3bhnqjy57Q&feature=youtu.be YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | April 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 4/1/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=ef2dd0876a347e49f8b61219e76ba782 PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=iOkUoKHP7fY&feature=youtu.be YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | March 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 3/11/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=835a08d2cc31125e0d557c5e41250acc PPTX]
+| style="width: 100pt; text-align:center;" | [https://www.youtube.com/watch?v=SKLs2MqvvVA&feature=youtu.be YOUTUBE]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | February 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 2/5/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=e6b26260df4c295cfdde4e45280c4156 PPTX]
+| style="width: 100pt; text-align:center;" | [Not recorded]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|- 
+| style="width: 500pt; text-align:left;"   | January 2020 NIC sub-project monthly call
+| style="width: 100pt; text-align:center;" | 1/3/2020
+| style="width: 100pt; text-align:center;" | [http://files.opencompute.org/oc/public.php?service=files&t=120c650bd67d013463eae3e281503ab3 PPTX]
+| style="width: 100pt; text-align:center;" | [Not recorded]
+| style="width: 150pt; text-align:center;" | OCP NIC sub-project
+|}
