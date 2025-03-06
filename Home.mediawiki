@@ -1,8 +1,24 @@
 <img src="https://github.com/opencomputeproject/OCP-SVR-NIC-Network_Interface_Card/assets/111308254/c7a39aa8-5f99-4063-aa4c-aaf5ebe64563" width="125" alt="NIC Sub-Project logo" />
 
+[[File:OCP-Open-compute-NIC-3-v2-1x-v1-42a.png|right]]
 ==Welcome==
 
-Welcome to the OCP NIC sub-project under OCP Server Project. The goal of this sub-project is to form a healthy ecosystem in OCP NIC space, under OCP framework
+Welcome to the OCP NIC sub-project under OCP Server Project. 
+
+The Open Compute Project (OCP) NIC (Network Interface Card) project group is a community-driven initiative that aims to develop and promote open and disaggregated NIC solutions for the data center. The group's charter includes:
+
+- Developing specifications and standards for OCP NICs, hardware and firmware interfaces, to ensure interoperability and compatibility among different vendors' products.
+
+- Encouraging innovation and collaboration among members to drive the development of new and improved NIC technologies that meet the needs of the data center & enterprise server industry.
+
+- Promoting the adoption of OCP NICs in the data center market by providing education and awareness about the benefits of OCP NIC solutions.
+
+- Fostering a community of developers, users, and vendors to contribute to the development and growth of the OCP NIC ecosystem.
+
+- Providing a forum for members to share their experiences, best practices, and use cases related to OCP NICs, and to collaborate on solutions to common challenges.
+
+
+The goal of this sub-project is to form a healthy ecosystem in OCP NIC space, under OCP framework
 
 ===Sub Project Lead ===
 
@@ -30,9 +46,12 @@ We are here to build a supportive, informative and inclusive community:
 
 	- Open to both adopters, and observers
 
+==Get Involved==
+*[https://ocp-all.groups.io/g/OCP-NIC OCP-NIC Groups.io Mailing List]
+
 ==Events==
 
-'''4/24/2024 to 4/25/2024''' OCP Regional Summit
+'''10/15/2024 to 10/17/2024''' OCP Global Summit
 
 More information about OCP events  can be found at: http://www.opencompute.org/community/events/ocp-events-calendar
 
@@ -43,7 +62,7 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 
 ===Released Specification Docs===
 
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -52,59 +71,25 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 ! style="width: 150pt;" | Contributor
 ! style="width: 100pt;" | Link<br>(No Change Bar)
 ! style="width: 100pt;" | Link<br>(Change Bar)
+
+
 |- 
 | style="text-align:left;" | OCP NIC '''3.0''' Specification
 | PDF
-| '''1.4.5''' Released
+| '''1.5.0''' Released
+| 09/20/2024
+| OCP NIC sub-project
+| [https://drive.google.com/file/d/1z7MU6Lpu8xQ19rprxHrL1bjaxtx106iV/view?usp=sharing Download]
+| [https://drive.google.com/file/d/1Gi2dbRH_jbrAhqCCrQBvMj03ZwfiBZkw/view?usp=sharing Download]
+
+|- 
+| style="text-align:left;" | OCP NIC '''3.0''' Specification
+| PDF
+| 1.4.5 Released
 | 06/26/2024
 | OCP NIC sub-project
 | [https://drive.google.com/file/d/1U3oEGiSWfupG4SnIdPuJ_8Nte2lJRqTN/view?usp=sharing Download]
 | [https://drive.google.com/file/d/1A3EYPg3JGjHQPbSF1cVy1RhlTVcgZHj1/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification
-| PDF
-| 1.3.0 Released
-| 11/01/2023
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1iFd6HKuLee4YvicUaXaZgEwXhJ0FEuI8/view?usp=sharing Download]
-| [https://drive.google.com/file/d/1AQ9O49Zm2TxQorRu3zlnq5L2JvYOV909/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification
-| PDF
-| 1.2.1 Released
-| 12/22/2022
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1U2SsBOyAaHMpQSTUb56jUET1XjO-Wb-H/view?usp=share_link Download]
-| [https://drive.google.com/file/d/1EcQ3ObZ-X-LrEPPQ5Bv5zg38HtXRp9Am/view?usp=share_link Download]
-
-|- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification
-| PDF
-| 1.2.0 Released
-| 09/13/2021
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1Zz1Qfqj72ROeQPaoS9L4KVeYHkFnzZmz/view?usp=sharing Download]
-| [https://drive.google.com/file/d/1gGfIuP6VJG-omEUZfL6SQCTUbHA9_75i/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification
-| PDF
-| 1.1.0 Released
-| 11/04/2020
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1VULGxYlM5Q7H_MmxuCFoe7DbEGnosS1C/view?usp=sharing Download]
-| [https://drive.google.com/file/d/1DWT017KwZFBZ3SC8zTDcvXISw-TxiuTs/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification
-| PDF
-| 1.0.0 Released
-| 12/20/2019
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/16NgHoCX1yZjqFlsNmkQqQApwb1ScvJ2b/view?usp=sharing Download]
-| [https://drive.google.com/file/d/1nOq5X2_6nNx8EYYwA9ByZooehqb8Hw8E/view?usp=sharing Download]
 
 |- 
 | style="text-align:left;" | OCP Mezzanine Card '''2.0''' Specification 
@@ -118,7 +103,7 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 
 ===Release Candidate (RC) Docs===
 
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -128,20 +113,20 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 ! style="width: 100pt;" | Link<br>(No Change Bar)
 ! style="width: 100pt;" | Link<br>(Change Bar)
 
-|- 
-| style="text-align:left;" | None at this time.
-| n/a
-| n/a
-| n/a
-| n/a
-| n/a
-| n/a
+|-
+| style="text-align:left;" | No RC at this time
+| 
+| 
+| 
+| 
+| 
+| 
 
 |}
 
 ===Working Draft Docs===
 
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -151,41 +136,18 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 ! style="width: 100pt;" | Link<br>(No Change Bar)
 ! style="width: 100pt;" | Link<br>(Change Bar)
 |- 
-| style="text-align:left;" | OCP NIC '''3.0''' Specification  (DRAFT)
-| PDF
-| 1.4.6
-| 06/26/2024
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1qLEJjXuoc7m5ZRNmux5FcGsdQWIFyFb6/view?usp=sharing Download]
-| [https://drive.google.com/file/d/1C1y-StloQ7Azkd5gdvSKHIHT_Y-mmKmk/view?usp=sharing Download]
-|- 
-| style="text-align:left;" | D-SFF mechanical 3D assembly STEP file  (DRAFT)
-| STEP
-| N/A
-| 04/01/2024
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1yFGNGASQWl6YwLb_i8jCXClNRgzBOpD7/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | D-SFF mechanical 3D assembly PDF file  (DRAFT)
-| PDF
-| N/A
-| 04/01/2024
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/14Z0ccXP_DzjIzJj9a8BcGOnAHEYVtE7V/view?usp=sharing Download]
-
-|- 
-| style="text-align:left;" | D-SFF mechanical 3D assembly Solidworks file  (DRAFT)
-| X_T
-| N/A
-| 04/01/2024
-| OCP NIC sub-project
-| [https://drive.google.com/file/d/1ugJpo-UexzB3hyFHdOXtps2WWpTMrx1S/view?usp=sharing Download]
+| style="text-align:left;" | No working draft at this time
+| 
+| 
+| 
+| 
+| 
+| 
 |}
 
 ===Supporting Collateral===
 
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -278,6 +240,20 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 | OCP NIC sub-project
 | [https://drive.google.com/file/d/1us8bfdlmJtzGPNJCC7LJy5FhkOjCmntI/view?usp=sharing Download]
 |- 
+| style="text-align:left;" | OCP NIC 3.0 2D Dual Small Form Factor (DSFF) mechanical drawings
+| ZIP/PDF
+| 1v00 Released
+| 09/19/2024
+| OCP NIC sub-project
+| [https://drive.google.com/file/d/15NbYrdMnouzBi7a1dZaRZDbiA4-G67wP/view?usp=sharing Download]
+|- 
+| style="text-align:left;" | OCP NIC 3.0 3D Dual Small Form Factor (DSFF) mechanical drawings
+| ZIP/STP
+| 1v00 Released
+| 09/19/2024
+| OCP NIC sub-project
+| [https://drive.google.com/file/d/1r8jJVj1fkcqIa1PbdCD_cd8detitMfxO/view?usp=sharing Download]
+|- 
 | style="text-align:left;" | OCP NIC 3.0 Thermal Models
 | Icepack with STEP
 | 0v80 Released
@@ -301,7 +277,7 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 |}
 
 ===Test Fixture Design Files===
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -341,9 +317,9 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 | style="text-align:left;" | OCP NIC 3.0 Shock & Vibe Fixtures Collateral (Mechanical drawings)
 | ZIP
 | N/A
-| 3/29/2019
-| Intel
-| [https://drive.google.com/file/d/1OsHmP8q6gXmjodhva83u1MxMihorANA5/view?usp=sharing Download]
+| 9/24/2024
+| Intel/Spirent
+| [https://drive.google.com/file/d/1e9sypUaqglIlJ04-vBOuacXP_-5qm0gW/view?usp=sharing Download]
 |- 
 | style="text-align:left;" | OCP NIC 3.0 SFF Thermal Test Fixtures Collateral (Mechanical)
 | ZIP
@@ -375,7 +351,7 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 |}
 
 ===Fixtures For Purchase===
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -393,7 +369,7 @@ More information about OCP events  can be found at: http://www.opencompute.org/c
 |}
 
 ===Presentations===
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Format
@@ -505,7 +481,7 @@ If there is a cancellation, we will try our best to cancel >24hrs before the mee
 Meeting minutes is sent out in mailing list and can be found at [http://lists.opencompute.org/pipermail/opencompute-mezz-card/ archive]
 
 ===Monthly NIC sub-project Community Meetings===
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Date
@@ -514,12 +490,66 @@ Meeting minutes is sent out in mailing list and can be found at [http://lists.op
 ! style="width: 150pt;" | Contributor
 
 |-
+| style="text-align:left;" | March 2025 NIC sub-project monthly call
+| 3/5/2025
+| [https://docs.google.com/presentation/d/12u9grU5PBE8BH-MYxRhO2FHd5xr8qL0D/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=w6P2BvfbGe8 YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | February 2025 NIC sub-project monthly call
+| 2/5/2025
+| [https://docs.google.com/presentation/d/1-jLpIsqVttF4ENxODF20d6XalTDV6uPK/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=1qpR1y1X94w YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | Skipped January 2025 meeting 
+| -
+| -
+| -
+| -
+|-
+| style="text-align:left;" | December 2024 NIC sub-project monthly call
+| 12/4/2024
+| [https://docs.google.com/presentation/d/1yNy93whoKBSzjtTxmrsBAtK_WZF-jYUQ/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=jbnr_8wkgQI YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | November 2024 NIC sub-project monthly call
+| 11/6/2024
+| [https://docs.google.com/presentation/d/1XDK6eP4KAP2f8ivrwDRU3S0nrsqvZo46/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=Eun8u1pGdvk YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | October 2024 NIC sub-project monthly call
+| 10/3/2024
+| [https://docs.google.com/presentation/d/1PPbQMofM74M89yCVMcICbBgTizigplPQ/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=p590kIP9czk YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | September 2024 NIC sub-project monthly call
+| 9/4/2024
+| [https://docs.google.com/presentation/d/1vXcGLLdBZC7Gg8ScO-_BnzgYqxpNF4Hc/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=MaV3sqlaug0 YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | August 2024 NIC sub-project monthly call
+| 8/7/2024
+| [https://docs.google.com/presentation/d/1if9php35JU8pkZW_l6LfBj01Vffnp7QX/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=skHs7A8a8gc YOUTUBE]
+| OCP NIC sub-project
+|-
+| style="text-align:left;" | July 2024 NIC sub-project monthly call
+| 7/3/2024
+| [https://docs.google.com/presentation/d/1OZkOwwMBM8bmr2ToaGkILyg_9D8yLIO4/edit?usp=sharing&ouid=108013041674894908350&rtpof=true&sd=true PPTX]
+| [https://www.youtube.com/watch?v=JrO8tIbz0PY YOUTUBE]
+| OCP NIC sub-project
+|-
 | style="text-align:left;" | June 2024 NIC sub-project monthly call
 | 6/5/2024
 | [https://docs.google.com/presentation/d/1t1ZgUTeGgrHhFFjr1NRR-vZH3qBasQRh/edit?usp=sharing&ouid=108013041674894908350&rtpof=true&sd=true PPTX]
 | [https://www.youtube.com/watch?v=jAZzBwzL_4A YOUTUBE]
 | OCP NIC sub-project
-|-|-
+|-
 | style="text-align:left;" | May 2024 NIC sub-project monthly call
 | 5/1/2024
 | [https://docs.google.com/presentation/d/1vbihOQKtzSrKVz16tC5Rt8rM0brCa245/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
@@ -834,7 +864,7 @@ Meeting minutes is sent out in mailing list and can be found at [http://lists.op
 |}
 
 ===Monthly NIC sub-project Update to Server Project===
-{| class="wikitable sortable" style="text-align:center";
+{| class="wikitable sortable" style="width:100%; text-align:center;";
 |-
 ! style="width: 400pt; text-align:left;" | Name
 ! style="width: 100pt;" | Date
@@ -842,29 +872,69 @@ Meeting minutes is sent out in mailing list and can be found at [http://lists.op
 ! style="width: 150pt;" | Contributor
 
 |- 
+| style="text-align:left;" | February 2025 NIC sub-project update to Server Project
+| 2/26/2025
+| [https://docs.google.com/presentation/d/1_gu2jTVSlQWSBPK1uOOvWwYWvt9KzgC-/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | January 2025 NIC sub-project update to Server Project
+| 1/22/2025
+| [https://docs.google.com/presentation/d/1-ZYdR1fpJhpTdJfpKEmwFWmwbNWJVE1u/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | December 2024 No Server Project meeting
+| -
+| -
+| -
+|- 
+| style="text-align:left;" | November 2024 NIC sub-project update to Server Project
+| 11/27/2024
+| [https://docs.google.com/presentation/d/1yhBRpkAu7k6QjbtCXKjWUch9sTvgruTk/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | October 2024 NIC sub-project update to Server Project
+| 10/23/2024
+| [https://docs.google.com/presentation/d/1PkjL94e2P8kBVUpA-yHhK-QTUx2RGTCc/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | September 2024 NIC sub-project update to Server Project
+| 9/25/2024
+| [https://docs.google.com/presentation/d/1hmsmvCwijtGgah7fH-mW3YPvW-HEXkdG/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | August 2024 NIC sub-project update to Server Project
+| 8/28/2024
+| [https://docs.google.com/presentation/d/13OMAIDEGwnjEGZZegOXxuYTHczeagrk3/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
+| style="text-align:left;" | July 2024 NIC sub-project update to Server Project
+| 7/24/2024
+| [https://docs.google.com/presentation/d/1PIdYk8cO38pkrlctC3Ege0ccHNYwyvZ8/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
+| OCP NIC sub-project
+|- 
 | style="text-align:left;" | June 2024 NIC sub-project update to Server Project
 | 6/26/2024
 | [https://docs.google.com/presentation/d/1t1ZgUTeGgrHhFFjr1NRR-vZH3qBasQRh/edit?usp=sharing&ouid=108013041674894908350&rtpof=true&sd=true PPTX]
 | OCP NIC sub-project
 |- 
 | style="text-align:left;" | May 2024 NIC sub-project update to Server Project
-| TBD
-| TBD
+| 5/22/2024
+| No update
 | OCP NIC sub-project
 |- 
 | style="text-align:left;" | April 2024 NIC sub-project update to Server Project
-| TBD
-| TBD
+| 4/24/2024
+| [https://docs.google.com/presentation/d/1yYDBs3yG0KvXPZyfCtKfGywi76UYzJJN/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
 | OCP NIC sub-project
 |- 
 | style="text-align:left;" | March 2024 NIC sub-project update to Server Project
-| TBD
-| TBD
+| 3/27/2024
+| [https://docs.google.com/presentation/d/1em8curjklA961tsAU832umyIjr9fZ8do/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
 | OCP NIC sub-project
 |- 
 | style="text-align:left;" | February 2024 NIC sub-project update to Server Project
-| TBD
-| TBD
+| 2/28/2024
+| [https://docs.google.com/presentation/d/1iQQ370zy82XUbPepoX4Lf-b0jeWr7nup/edit?usp=sharing&ouid=109675522896041210712&rtpof=true&sd=true PPTX]
 | OCP NIC sub-project
 |- 
 | style="text-align:left;" | January 2024 NIC sub-project update to Server Project
@@ -1055,6 +1125,8 @@ Meeting minutes is sent out in mailing list and can be found at [http://lists.op
 |}
 
 ===Recordings from Past Calls===
+:- [https://opencompute-org.zoom.us/rec/share/kZqpuSdOqo6mbWN8f19tzq2gxjPREligDNznqnzIJzLHJU1nBqDLJ5HUl65XtUFD.UQ5-60_ViFPYa2gt February 5th, 2025]
+:- [https://opencompute-org.zoom.us/rec/share/h-BIGLvXRRm-3RwOVwQ0-7Pdej2uimu2Tgq1OzKeU7E4IzTLN0vIHoRRzUGjrkML.8Q4czgPlExgk0fQR Dec 4th, 2025]
 :- [https://www.youtube.com/watch?v=KfP_-wHMnCA March 1, 2023]
 :- [https://www.youtube.com/watch?v=i3gUwMhjgoE Dec 7, 2022]
 :- [https://www.youtube.com/watch?v=SYM3pIT-BCE November 2nd, 2022]
